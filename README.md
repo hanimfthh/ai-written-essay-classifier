@@ -1,8 +1,11 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8A2A78&height=120&section=header" alt="header"/> 
 <h1 align="center">🤖 Human and AI-generated Movie Reviews Classifier</h1>
 <h4 align="center">Status: <i>Completed</i></h4>
-<h4 align = "center"> Authors: <a href = 'https://github.com/husnazainurin'>Husna Zainurin</a> and Norhanim Fatihah Ahmad</h4>
+<h4 style="text-align: center;">
+  Authors: <a href="https://github.com/husnazainurin">Husna Zainurin</a> and <a href="https://github.com/hanimfthh">Norhanim Fatihah Ahmad</a>
+</h4>
 <hr>
+
 
 <p align = "center">A dashboard that classify between human-written and AI-generated favorite movie reviews, just to understand AI language framework a little bit better.</p>
 
